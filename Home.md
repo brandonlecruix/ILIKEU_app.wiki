@@ -1,4 +1,4 @@
-# about I LIKE U!
+# I LIKE U app
 ![ILIKEU logo](https://raw.githubusercontent.com/brandonlecruix/ILIKEU_app/master/icons/128.png)
 > This is a Chrome app extension <br> 
 that run over Instagram website and <br>
